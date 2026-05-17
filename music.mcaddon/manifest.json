@@ -1,0 +1,36 @@
+  {
+  "format_version": 2,
+  "header": {
+    "name": "music",
+    "description": "by houukhhk",
+    "uuid": "25ec0215-8f17-4439-bd7e-5ab87b204d1a",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "uuid": "399c9194-2d61-4298-bf04-cbefc26deeb7",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.8.0-beta"
+    }
+  ]
+}
